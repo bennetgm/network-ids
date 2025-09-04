@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ipynb_checkpoints
+
+# Data & large files
+data/
+*.pcap
+*.pkl
+*.joblib
+
+# OS / editor files
+.DS_Store
+.vscode/
+.idea/
